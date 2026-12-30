@@ -1,0 +1,17 @@
+tipo,id,valor,unidad
+celda,C01,3.61,V
+celda,C02,3.59,V
+celda,C03,3.63,V
+celda,C04,3.60,V
+celda,C05,3.58,V
+celda,C06,3.64,V
+celda,C07,3.57,V
+celda,C08,3.62,V
+celda,C09,3.60,V
+celda,C10,3.65,V
+celda,C11,3.56,V
+celda,C12,3.61,V
+temperatura,T01,24.4,°C
+temperatura,T02,25.1,°C
+temperatura,T03,25.8,°C
+temperatura,T04,24.7,°C
