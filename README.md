@@ -61,6 +61,10 @@ streamlit run src/app.py
 
 Se abrirá automáticamente en tu navegador (normalmente en `http://localhost:8501`).
 
+## Link directo
+
+https://bms-dashboard-araba-motorsport.streamlit.app
+
 ## Cómo cargar datos
 
 Al iniciar la aplicación tienes dos opciones:
